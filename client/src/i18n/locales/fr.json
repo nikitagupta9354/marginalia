@@ -1,0 +1,140 @@
+{
+  "brand": "Marginalia",
+  "nav": {
+    "library": "Bibliothèque",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "logout": "Se déconnecter",
+    "language": "Langue",
+    "toLight": "Passer en mode clair",
+    "toDark": "Passer en mode sombre",
+    "skip": "Aller au contenu"
+  },
+  "landing": {
+    "title": "Ce que vous gardez aujourd’hui vous revient quand vous l’avez oublié.",
+    "lead": "Marginalia garde vos citations, idées et mots, dans toutes les langues. Chaque jour, l’une d’elles vous revient, et vous lui répondez dans la marge.",
+    "cta": "Commencer votre bibliothèque",
+    "haveAccount": "J’ai déjà un compte",
+    "demoMargin": "À relire avant le prochain chapitre.",
+    "demoDate": "Revenue aujourd’hui",
+    "features": {
+      "return": {
+        "title": "Un retour par jour",
+        "body": "Chaque jour, l’une de vos anciennes entrées refait surface, pour que rien de ce que vous avez gardé ne tombe dans l’oubli."
+      },
+      "margin": {
+        "title": "Répondez dans la marge",
+        "body": "Ajoutez une note à côté d’une ancienne idée et voyez comment votre pensée a évolué."
+      },
+      "language": {
+        "title": "Chaque langue, dans son écriture",
+        "body": "Chaque entrée garde sa langue, son écriture et son sens de lecture, quelle que soit la langue de l’application."
+      }
+    },
+    "footer": "Vos entrées restent privées."
+  },
+  "auth": {
+    "loginTitle": "Content de vous revoir",
+    "loginLead": "Connectez-vous pour voir le retour du jour.",
+    "registerTitle": "Commencez votre bibliothèque",
+    "registerLead": "C’est gratuit, et vos entrées restent privées.",
+    "name": "Nom",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "passwordHint": "Au moins 8 caractères",
+    "show": "Afficher le mot de passe",
+    "hide": "Masquer le mot de passe",
+    "login": "Se connecter",
+    "register": "Créer un compte",
+    "noAccount": "Nouveau ici ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "submitting": "Un instant",
+    "errRequired": "Ce champ est obligatoire",
+    "errEmail": "Saisissez une adresse e-mail valide",
+    "errPassword": "Utilisez au moins 8 caractères"
+  },
+  "library": {
+    "title": "Bibliothèque",
+    "returnTitle": "Le retour du jour",
+    "returnFirstSaved": "Enregistrée le {{date}}",
+    "returnEmpty": "Enregistrez quelques entrées et l’une d’elles vous reviendra demain.",
+    "writeBack": "Écrire dans la marge",
+    "another": "En montrer une autre",
+    "search": "Rechercher un texte, une source ou une étiquette",
+    "filterAll": "Tout",
+    "favorites": "Favoris",
+    "newEntry": "Nouvelle entrée",
+    "emptyTitle": "Votre bibliothèque est vide",
+    "emptyBody": "Ajoutez une citation qui vous a plu, une idée que vous avez eue ou un mot que vous ne voulez pas perdre.",
+    "emptyCta": "Ajouter la première entrée",
+    "noResults": "Aucun résultat. Essayez un autre mot ou retirez les filtres.",
+    "loadMore": "Afficher plus",
+    "entries": "Entrées",
+    "streak": "Jours consécutifs",
+    "last12": "12 dernières semaines",
+    "export": "Exporter en Markdown",
+    "tags": "Étiquettes"
+  },
+  "entry": {
+    "kinds": {
+      "quote": "Citation",
+      "idea": "Idée",
+      "word": "Mot"
+    },
+    "composer": {
+      "titleNew": "Nouvelle entrée",
+      "titleEdit": "Modifier l’entrée",
+      "kind": "Type",
+      "text": "Texte",
+      "textPlaceholder": "Écrivez ou collez-le ici",
+      "hint": "Entourez des mots de ==doubles signes égal== pour les surligner.",
+      "source": "Source",
+      "sourcePlaceholder": "Livre, personne ou lieu (facultatif)",
+      "language": "Langue de l’entrée",
+      "tags": "Étiquettes",
+      "tagsPlaceholder": "métier, mémoire",
+      "save": "Enregistrer l’entrée",
+      "saveChanges": "Enregistrer les modifications",
+      "cancel": "Annuler",
+      "close": "Fermer",
+      "errText": "Écrivez d’abord quelque chose"
+    },
+    "margin": {
+      "title": "Dans la marge",
+      "placeholder": "Répondez à celui que vous étiez",
+      "add": "Ajouter la note",
+      "delete": "Supprimer la note"
+    },
+    "actions": {
+      "favorite": "Ajouter aux favoris",
+      "unfavorite": "Retirer des favoris",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "confirmDelete": "Supprimer l’entrée"
+    }
+  },
+  "toast": {
+    "saved": "Entrée enregistrée",
+    "updated": "Modifications enregistrées",
+    "deleted": "Entrée supprimée",
+    "marginAdded": "Note ajoutée",
+    "exported": "Fichier Markdown téléchargé",
+    "welcome": "Bienvenue, {{name}}",
+    "loggedOut": "Vous êtes déconnecté"
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "L’e-mail ou le mot de passe est incorrect.",
+    "EMAIL_TAKEN": "Un compte existe déjà avec cet e-mail. Essayez de vous connecter.",
+    "VALIDATION": "Certains champs sont à corriger.",
+    "UNAUTHORIZED": "Votre session a expiré. Connectez-vous à nouveau.",
+    "RATE_LIMIT": "Trop de tentatives. Attendez quelques minutes et réessayez.",
+    "NOT_FOUND": "Nous n’avons rien trouvé.",
+    "SERVER_ERROR": "Un problème est survenu de notre côté. Réessayez.",
+    "NETWORK": "Impossible de joindre le serveur. Vérifiez votre connexion."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "body": "Cette page n’est pas dans la bibliothèque.",
+    "back": "Retour à l’accueil"
+  }
+}

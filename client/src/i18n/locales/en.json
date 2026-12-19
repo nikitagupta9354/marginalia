@@ -1,0 +1,140 @@
+{
+  "brand": "Marginalia",
+  "nav": {
+    "library": "Library",
+    "login": "Log in",
+    "register": "Create account",
+    "logout": "Log out",
+    "language": "Language",
+    "toLight": "Switch to light mode",
+    "toDark": "Switch to dark mode",
+    "skip": "Skip to content"
+  },
+  "landing": {
+    "title": "What you save today comes back when you’ve forgotten it.",
+    "lead": "Marginalia keeps your quotes, ideas and words in any language. Each day it returns one of them, and you write back in the margin.",
+    "cta": "Start your library",
+    "haveAccount": "I already have an account",
+    "demoMargin": "Reread this before the next chapter.",
+    "demoDate": "Returned today",
+    "features": {
+      "return": {
+        "title": "One return a day",
+        "body": "Every day one of your older entries resurfaces, so nothing you saved stays forgotten."
+      },
+      "margin": {
+        "title": "Write back in the margin",
+        "body": "Add a note beside a past idea and see how your thinking has changed."
+      },
+      "language": {
+        "title": "Every language, in its own script",
+        "body": "Each entry keeps its language, script and direction, whatever language the app is in."
+      }
+    },
+    "footer": "Your entries are private to you."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginLead": "Log in to see today’s return.",
+    "registerTitle": "Start your library",
+    "registerLead": "It’s free, and your entries stay private.",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "show": "Show password",
+    "hide": "Hide password",
+    "login": "Log in",
+    "register": "Create account",
+    "noAccount": "New here?",
+    "haveAccount": "Already have an account?",
+    "submitting": "Please wait",
+    "errRequired": "This field is required",
+    "errEmail": "Enter a valid email address",
+    "errPassword": "Use at least 8 characters"
+  },
+  "library": {
+    "title": "Library",
+    "returnTitle": "Today’s return",
+    "returnFirstSaved": "Saved on {{date}}",
+    "returnEmpty": "Save a few entries and one will come back to you tomorrow.",
+    "writeBack": "Write in the margin",
+    "another": "Show another",
+    "search": "Search text, source or tag",
+    "filterAll": "All",
+    "favorites": "Favorites",
+    "newEntry": "New entry",
+    "emptyTitle": "Your library is empty",
+    "emptyBody": "Add a quote you liked, an idea you had, or a word you don’t want to lose.",
+    "emptyCta": "Add the first entry",
+    "noResults": "Nothing matches. Try a different word or clear the filters.",
+    "loadMore": "Load more",
+    "entries": "Entries",
+    "streak": "Day streak",
+    "last12": "Last 12 weeks",
+    "export": "Export as Markdown",
+    "tags": "Tags"
+  },
+  "entry": {
+    "kinds": {
+      "quote": "Quote",
+      "idea": "Idea",
+      "word": "Word"
+    },
+    "composer": {
+      "titleNew": "New entry",
+      "titleEdit": "Edit entry",
+      "kind": "Type",
+      "text": "Text",
+      "textPlaceholder": "Write or paste it here",
+      "hint": "Wrap words in ==double equals== to highlight them.",
+      "source": "Source",
+      "sourcePlaceholder": "Book, person or place (optional)",
+      "language": "Language of the entry",
+      "tags": "Tags",
+      "tagsPlaceholder": "craft, memory",
+      "save": "Save entry",
+      "saveChanges": "Save changes",
+      "cancel": "Cancel",
+      "close": "Close",
+      "errText": "Write something first"
+    },
+    "margin": {
+      "title": "In the margin",
+      "placeholder": "Write back to your past self",
+      "add": "Add note",
+      "delete": "Delete note"
+    },
+    "actions": {
+      "favorite": "Add to favorites",
+      "unfavorite": "Remove from favorites",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirmDelete": "Delete entry"
+    }
+  },
+  "toast": {
+    "saved": "Entry saved",
+    "updated": "Changes saved",
+    "deleted": "Entry deleted",
+    "marginAdded": "Note added",
+    "exported": "Markdown file downloaded",
+    "welcome": "Welcome, {{name}}",
+    "loggedOut": "You’re logged out"
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "Email or password is incorrect.",
+    "EMAIL_TAKEN": "An account with this email already exists. Try logging in.",
+    "VALIDATION": "Some fields need attention.",
+    "UNAUTHORIZED": "Your session has ended. Log in again.",
+    "RATE_LIMIT": "Too many attempts. Wait a few minutes and try again.",
+    "NOT_FOUND": "We couldn’t find that.",
+    "SERVER_ERROR": "Something went wrong on our side. Try again.",
+    "NETWORK": "Can’t reach the server. Check your connection."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page isn’t in the library.",
+    "back": "Go home"
+  }
+}
